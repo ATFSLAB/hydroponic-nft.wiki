@@ -13,5 +13,5 @@
 
   * [식물공장 내 생육 기간에 따른 CO2, O2 흡수-농도 변화](https://www.jstage.jst.go.jp/article/seitaikogaku1989/3/1/3_1_1/_pdf); Y.Kitaya. 1990.
 
- * [**R/B 색상 식물 생장 LED에 녹색광을 추가시 생장 촉진](http://hortsci.ashspublications.org/content/39/7/1617.full.pdf+html); 김현혜. 2004; 유사한 광속 조건에서 기존의 적-청 식물 생장 LED에 녹색광을 추가했을 때 (혼합비 R:G:B=15:25:60; 쿨화이트 백색광 2:5:3 대비) 생장 촉진 효과.
+  * [**R/B 색상 식물 생장 LED에 녹색광을 추가시 생장 촉진**](http://hortsci.ashspublications.org/content/39/7/1617.full.pdf+html); 김현혜. 2004; 유사한 광속 조건에서 기존의 적-청 식물 생장 LED에 녹색광을 추가했을 때 (혼합비 R:G:B=15:25:60; 쿨화이트 백색광 2:5:3 대비) 생장 촉진 효과.
   
