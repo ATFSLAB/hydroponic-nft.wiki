@@ -1,10 +1,10 @@
 * 식물공장 내 생육 조건
 
   * [식물공장의 기초 연구](https://www.jstage.jst.go.jp/article/ecb1963/26/3/26_3_107/_pdf) A.Ikeda et al. 1988.
-  양상추; 12/24hr daylight; 132-320Lx; CO2 400-3200ppm; 광 노출 시간과 고농도 CO2 환경에서 생육 효과는 늘어남.
+  양상추; 12/24hr daylight; 132-320PPF; CO2 400-3200ppm; 광 노출 시간과 고농도 CO2 환경에서 생육 효과는 늘어남.
 
   * [연속광 환경의 식물의 생장](https://www.jstage.jst.go.jp/article/seitaikogaku1989/6/1/6_1_1/_pdf) A.Ikeda et al. 1993.
-  양상추; 12/24hr daylight; 132-320Lx; CO2 400-3200ppm; 
+  양상추; 12/24hr daylight; 132-320PPF; CO2 400-3200ppm; 
 
   * [**광품질, 일장 시간, 온도 변화에 따른 양상추/래디쉬 생장**](https://www.jstage.jst.go.jp/article/jcs1927/58/4/58_4_689/_pdf) K.Inada. 1989; 동일 광속(PPF)에서 적색광 영역 강도에 따라 생장 촉진. 일장 20H 최적. 24H 늘어나도 생장 촉진 없음. 정온보다는 20도에서 5도 편차 주기일 때 생장 촉진 효과가 있음.
 
